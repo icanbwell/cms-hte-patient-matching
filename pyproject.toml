@@ -39,14 +39,14 @@ Repository = "https://github.com/icanbwell/cms-hte-patient-matching"
 [project.optional-dependencies]
 fhir = ["httpx", "fhirschemapy"]
 cache = ["duckdb", "rapidfuzz"]
-mongo = ["pymongo>=4.7"]
+mongo = ["pymongo>=4.20.3"]
 scheduler = ["apscheduler"]
 all = [
     "httpx",
     "fhirschemapy",
     "duckdb",
     "rapidfuzz",
-    "pymongo>=4.7",
+    "pymongo>=4.20.3",
     "apscheduler",
 ]
 
